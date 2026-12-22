@@ -1,0 +1,21 @@
+{
+  "name": "AinReis Barber",
+  "short_name": "AinReis Barber",
+  "description": "Agendamento online, produtos e gestão para barbearia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f11",
+  "theme_color": "#d4a373",
+  "icons": [
+    {
+      "src": "/img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
