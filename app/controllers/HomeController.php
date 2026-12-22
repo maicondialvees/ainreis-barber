@@ -7,7 +7,6 @@ namespace App\Controllers;
 use App\Models\Appointment;
 use App\Models\Barber;
 use App\Models\Notification;
-use App\Models\Product;
 use App\Models\Service;
 
 class HomeController
@@ -16,7 +15,6 @@ class HomeController
     {
         $barbers = Barber::allActive();
         $services = Service::allActive();
-        $products = Product::allActive();
         $flash = $_SESSION['flash'] ?? null;
         unset($_SESSION['flash']);
 

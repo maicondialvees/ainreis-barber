@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#d4a373">
-  <title>AinReis Barber - Agendamento e Bar</title>
+  <title>AinReis Barber - Agendamento Online</title>
   <link rel="manifest" href="/manifest.json">
   <link rel="stylesheet" href="/css/style.css">
 </head>
@@ -17,7 +17,6 @@
       </a>
       <nav>
         <a href="/">Agendar</a>
-        <a href="#produtos">Bar &amp; Produtos</a>
         <?php if (!empty($_SESSION['user'])): ?>
           <?php if (($_SESSION['user']['role'] ?? '') === 'admin'): ?>
             <a href="/admin">Painel Admin</a>
@@ -85,37 +84,17 @@
         </form>
       </div>
 
-      <div>
-        <div class="card" style="margin-bottom:20px;">
-          <h2>Serviços</h2>
-          <?php foreach ($services as $service): ?>
-            <div class="list-item">
-              <div>
-                <strong><?= htmlspecialchars($service['name'], ENT_QUOTES, 'UTF-8') ?></strong>
-                <div class="stat-label"><?= (int) $service['duration_minutes'] ?> min</div>
-              </div>
-              <div class="price">R$ <?= number_format((float) $service['price'], 2, ',', '.') ?></div>
+      <div class="card">
+        <h2>Serviços</h2>
+        <?php foreach ($services as $service): ?>
+          <div class="list-item">
+            <div>
+              <strong><?= htmlspecialchars($service['name'], ENT_QUOTES, 'UTF-8') ?></strong>
+              <div class="stat-label"><?= (int) $service['duration_minutes'] ?> min</div>
             </div>
-          <?php endforeach; ?>
-        </div>
-
-        <div class="card" id="produtos">
-          <h2>Bar &amp; Produtos (Cervejas, Bebidas e Cuidados)</h2>
-          <?php if (empty($products)): ?>
-            <p class="stat-label">Nenhum produto disponível no momento.</p>
-          <?php else: ?>
-            <?php foreach ($products as $product): ?>
-              <div class="list-item">
-                <div>
-                  <strong><?= htmlspecialchars($product['name'], ENT_QUOTES, 'UTF-8') ?></strong>
-                  <span class="pill"><?= htmlspecialchars($product['category'], ENT_QUOTES, 'UTF-8') ?></span>
-                  <div class="stat-label">Estoque: <?= (int) $product['stock'] ?> un.</div>
-                </div>
-                <div class="price">R$ <?= number_format((float) $product['price'], 2, ',', '.') ?></div>
-              </div>
-            <?php endforeach; ?>
-          <?php endif; ?>
-        </div>
+            <div class="price">R$ <?= number_format((float) $service['price'], 2, ',', '.') ?></div>
+          </div>
+        <?php endforeach; ?>
       </div>
     </div>
 
@@ -149,5 +128,6 @@
       });
     }
   </script>
+  <script src="/js/app.js"></script>
 </body>
 </html>

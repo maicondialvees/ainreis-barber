@@ -41,12 +41,18 @@ $routes = [
     'POST /login' => [\App\Controllers\AuthController::class, 'login'],
     'GET /register' => [\App\Controllers\AuthController::class, 'showRegister'],
     'POST /register' => [\App\Controllers\AuthController::class, 'register'],
+    'GET /auth/google' => [\App\Controllers\AuthController::class, 'socialGoogle'],
+    'GET /auth/icloud' => [\App\Controllers\AuthController::class, 'socialIcloud'],
+    'POST /auth/social-demo' => [\App\Controllers\AuthController::class, 'socialDemoLogin'],
     'GET /logout' => [\App\Controllers\AuthController::class, 'logout'],
     'GET /admin' => [\App\Controllers\AdminController::class, 'dashboard'],
+    'GET /admin/dre.csv' => [\App\Controllers\AdminController::class, 'exportDreCsv'],
     'POST /admin/agendamentos/status' => [\App\Controllers\AdminController::class, 'updateStatus'],
     'POST /admin/servicos' => [\App\Controllers\AdminController::class, 'storeService'],
     'POST /admin/barbeiros' => [\App\Controllers\AdminController::class, 'storeBarber'],
     'POST /admin/produtos' => [\App\Controllers\AdminController::class, 'storeProduct'],
+    'POST /admin/caixa/venda' => [\App\Controllers\AdminController::class, 'storeCashSale'],
+    'POST /admin/caixa/despesa' => [\App\Controllers\AdminController::class, 'storeCashExpense'],
     'POST /admin/notificacoes/ler' => [\App\Controllers\AdminController::class, 'markNotificationsRead'],
 ];
 
