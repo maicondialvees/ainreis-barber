@@ -13,6 +13,10 @@ class HomeController
 {
     public function index(): void
     {
+        if (empty($_SESSION['user'])) {
+            header('Location: /login');
+            exit;
+        }
         $barbers = Barber::allActive();
         $services = Service::allActive();
         $flash = $_SESSION['flash'] ?? null;

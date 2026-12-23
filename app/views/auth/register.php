@@ -12,7 +12,7 @@
   <div class="container">
     <div class="card auth-box">
       <div class="auth-logo">
-        <img src="/img/logo.png" alt="AinReis Barber" onerror="this.style.display='none'">
+        <img src="/img/logo-horizontal.png" alt="AinReis Barber" onerror="this.style.display='none'">
         <h2 style="color: var(--accent); margin:0;">Criar Conta</h2>
       </div>
 

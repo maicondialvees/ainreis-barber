@@ -36,3 +36,33 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+document.addEventListener('DOMContentLoaded', () => {
+  const tabButtons = document.querySelectorAll('[data-tab-target]');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+  if (tabButtons.length > 0) {
+    const activateTab = (id) => {
+      tabButtons.forEach((b) => b.classList.toggle('active', b.getAttribute('data-tab-target') === id));
+      tabPanels.forEach((p) => p.classList.toggle('active', p.id === id));
+      try { localStorage.setItem('ainreis_admin_tab', id); } catch (_) {}
+    };
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => activateTab(btn.getAttribute('data-tab-target')));
+    });
+    const saved = (() => { try { return localStorage.getItem('ainreis_admin_tab'); } catch (_) { return null; } })();
+    const initial = saved && document.getElementById(saved) ? saved : tabButtons[0].getAttribute('data-tab-target');
+    activateTab(initial);
+  }
+
+  const saleKind = document.getElementById('sale_kind');
+  const serviceFields = document.getElementById('pdv-service-fields');
+  const productFields = document.getElementById('pdv-product-fields');
+  if (saleKind && serviceFields && productFields) {
+    const syncPdv = () => {
+      const isProd = saleKind.value === 'produto';
+      serviceFields.style.display = isProd ? 'none' : 'block';
+      productFields.style.display = isProd ? 'block' : 'none';
+    };
+    saleKind.addEventListener('change', syncPdv);
+    syncPdv();
+  }
+});
