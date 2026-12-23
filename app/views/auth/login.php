@@ -12,8 +12,8 @@
   <div class="container">
     <div class="card auth-box">
       <div class="auth-logo">
-        <img src="/img/logo-horizontal.png" alt="AinReis Barber" onerror="this.style.display='none'">
-        <h2 style="color: var(--accent); margin:0;">AinReis Barber</h2>
+        <img src="/img/logo-horizontal2.jpeg" alt="AinReis Barber" onerror="this.style.display='none'">
+        
       </div>
 
       <?php if (!empty($flash)): ?>

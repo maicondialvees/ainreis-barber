@@ -12,11 +12,11 @@
   <div class="container">
     <header>
       <a class="brand" href="/admin">
-        <img src="/img/logo-horizontal.png" alt="AinReis Barber" onerror="this.style.display='none'">
-        <h1>AinReis Barber — Gestão</h1>
+        <img src="/img/logo-horizontal2.jpeg" alt="AinReis Barber" onerror="this.style.display='none'">
+        
       </a>
       <nav>
-        <span style="color:var(--muted); font-size:0.9rem;"><?= htmlspecialchars($user['name'], ENT_QUOTES, 'UTF-8') ?></span>
+        <span style="color:#374151; font-size:0.9rem; font-weight:600;"><?= htmlspecialchars($user['name'], ENT_QUOTES, 'UTF-8') ?></span>
         <a href="/">Portal Cliente</a>
         <a href="/logout">Sair</a>
       </nav>

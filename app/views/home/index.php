@@ -12,7 +12,7 @@
   <div class="container">
     <header>
       <a class="brand" href="/">
-        <img src="/img/logo-horizontal.png" alt="AinReis Barber" onerror="this.style.display='none'">
+        <img src="/img/logo-horizontal2.jpeg" alt="AinReis Barber" onerror="this.style.display='none'">
         <h1>AinReis Barber</h1>
       </a>
       <nav>

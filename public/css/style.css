@@ -276,3 +276,87 @@ th { color: var(--muted); font-weight: 600; }
   max-width: 300px;
   margin: 0 auto 8px;
 }
+/* === Header Escuro Final (AinReis Management) === */
+header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  background: linear-gradient(180deg, #12151c 0%, #090b0f 100%) !important;
+  color: #f3f4f6 !important;
+  padding: 12px 20px !important;
+  border-radius: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5) !important;
+  margin-bottom: 20px !important;
+}
+header .brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-width: 180px;
+}
+header .brand img {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: auto !important;
+  height: 44px !important;
+  max-width: 260px !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  mix-blend-mode: normal !important;
+}
+header nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+header nav a,
+header nav span {
+  color: #e5e7eb !important;
+  text-decoration: none !important;
+  font-size: 0.9rem !important;
+}
+header nav a:hover {
+  color: var(--accent, #d4a373) !important;
+}
+/* === Logo Horizontal — Escala Maior, Nitidez e Borda Suave === */
+header {
+  padding: 14px 22px !important;
+  gap: 18px !important;
+  flex-wrap: wrap;
+}
+header .brand {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+}
+header .brand img,
+.auth-logo img {
+  height: 64px !important;
+  width: auto !important;
+  max-width: 390px !important;
+  object-fit: contain !important;
+  background: #090b0f !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 12px !important;
+  padding: 4px 10px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(59, 130, 246, 0.14) !important;
+  filter: contrast(1.08) saturate(1.12) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.55)) !important;
+  image-rendering: -webkit-optimize-contrast;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+header .brand img:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 18px rgba(59, 130, 246, 0.22) !important;
+}
+.auth-logo img {
+  height: 82px !important;
+  max-width: 440px !important;
+  margin: 0 auto 12px;
+}
+@media (max-width: 640px) {
+  header .brand img {
+    height: 50px !important;
+    max-width: 270px !important;
+  }
+}
